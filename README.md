@@ -6,7 +6,8 @@
   <a href="https://illayavraham-dev.netlify.app/">Portfolio</a> ·
   <a href="https://webloomix.netlify.app/">WEBLOOMIX</a> ·
   <a href="https://www.instagram.com/illay.av/">Instagram</a> ·
-  <a href="https://www.linkedin.com/in/illayav/">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/illayav/">LinkedIn</a> ·
+  <a href="https://medium.com/@illayav29">Medium</a>
 </p>
 
 ## About me
@@ -22,6 +23,10 @@ I'm Illay Avraham, a web developer and digital entrepreneur. I design and develo
 | [Eilat Wash](https://eilatwash.netlify.app/) | Website for a mobile car wash business | Website developer |
 | [Illay Avraham – Portfolio](https://illayavraham-dev.netlify.app/) | Personal website and project portfolio | Designer and developer |
 
+## Articles
+
+- [How I Built QuitSmokingIL — My Journey as a Young Web Developer](https://medium.com/@illayav29/how-i-built-quitsmokingil-my-journey-as-a-young-web-developer-084cff3b31f6) — published on Medium.
+
 ## תחומי הפעילות שלי
 
 - פיתוח ועיצוב אתרים ומערכות אינטרנט.
@@ -30,6 +35,7 @@ I'm Illay Avraham, a web developer and digital entrepreneur. I design and develo
 
 ## Links
 
+- [Medium – Illay Avraham](https://medium.com/@illayav29)
 - [LinkedIn – Illay Avraham](https://www.linkedin.com/in/illayav/)
 - [Personal website – האתר האישי](https://illayavraham-dev.netlify.app/)
 - [WEBLOOMIX – האתר העסקי](https://webloomix.netlify.app/)
