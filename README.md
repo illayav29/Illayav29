@@ -5,7 +5,8 @@
 <p align="center">
   <a href="https://illayavraham-dev.netlify.app/">Portfolio</a> ·
   <a href="https://webloomix.netlify.app/">WEBLOOMIX</a> ·
-  <a href="https://www.instagram.com/illay.av/">Instagram</a>
+  <a href="https://www.instagram.com/illay.av/">Instagram</a> ·
+  <a href="https://www.linkedin.com/in/illayav/">LinkedIn</a>
 </p>
 
 ## About me
@@ -29,6 +30,7 @@ I'm Illay Avraham, a web developer and digital entrepreneur. I design and develo
 
 ## Links
 
+- [LinkedIn – Illay Avraham](https://www.linkedin.com/in/illayav/)
 - [Personal website – האתר האישי](https://illayavraham-dev.netlify.app/)
 - [WEBLOOMIX – האתר העסקי](https://webloomix.netlify.app/)
 - [Instagram – @illay.av](https://www.instagram.com/illay.av/)
