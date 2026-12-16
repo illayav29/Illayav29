@@ -26,6 +26,7 @@ I'm Illay Avraham, a web developer and digital entrepreneur. I design and develo
 ## Articles
 
 - [How I Built QuitSmokingIL — My Journey as a Young Web Developer](https://medium.com/@illayav29/how-i-built-quitsmokingil-my-journey-as-a-young-web-developer-084cff3b31f6) — published on Medium.
+- [עילאי אברהם – הדרך שלי כמפתח אתרים ויזם דיגיטלי בגיל 16](https://medium.com/p/1cf62a06f210) — published on Medium (Hebrew).
 
 ## תחומי הפעילות שלי
 
